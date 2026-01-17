@@ -3,7 +3,7 @@ const Footer = () => {
     return (
           <footer>
         <div className="footer-content">
-            <p>&copy; 2024 MovieStore. All Rights Reserved.</p>
+            <p>&copy; 2026 MovieStore. All Rights Reserved.</p>
             <div className="socials">
                 <i className="fab fa-facebook"></i>
                 <i className="fab fa-twitter"></i>
